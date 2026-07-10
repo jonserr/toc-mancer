@@ -1,0 +1,16 @@
+name: uv
+description: uv Python package manager documentation (MkDocs Material).
+start_url: "https://docs.astral.sh/uv/"
+adapter: mkdocs
+format: jsonl
+include:
+  - "/uv/"
+exclude:
+  - "/uv/reference/"
+selectors:
+  toc:
+    - ".md-nav__link"
+  content:
+    - "article.md-content__inner"
+    - "main"
+notes: MkDocs Material; jsonl is a good default for RAG ingestion.

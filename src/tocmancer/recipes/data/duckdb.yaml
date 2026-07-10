@@ -1,0 +1,19 @@
+name: duckdb
+description: DuckDB SQL documentation.
+start_url: "https://duckdb.org/docs/"
+adapter: generic
+format: md
+include:
+  - "/docs/"
+exclude:
+  - "/docs/archive/"
+selectors:
+  toc:
+    - "nav a"
+    - ".sidenavigation a"
+  content:
+    - "main"
+    - "article"
+    - ".content"
+notes: Jekyll site; generic adapter with sidebar selectors works well.
+max_pages: 200

@@ -1,0 +1,17 @@
+name: fastapi
+description: FastAPI web framework tutorial and user guide (MkDocs Material).
+start_url: "https://fastapi.tiangolo.com/tutorial/"
+adapter: mkdocs
+format: md
+include:
+  - "/tutorial/"
+  - "/advanced/"
+exclude:
+  - "/reference/"
+selectors:
+  toc:
+    - ".md-nav__link"
+  content:
+    - "article.md-content__inner"
+    - "main"
+notes: MkDocs Material; scope to /tutorial/ and /advanced/ to avoid the API reference.

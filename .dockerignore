@@ -1,0 +1,19 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+.mypy_cache
+dist
+build
+*.egg-info
+out
+intake
+.DS_Store
+
+# Not needed inside any image build context
+.gitignore
+compose.yml
+docker
+tocmancer-docker
+.github

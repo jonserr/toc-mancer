@@ -1,0 +1,16 @@
+name: polars
+description: Polars user guide (MkDocs Material).
+start_url: "https://docs.pola.rs/"
+adapter: mkdocs
+format: md
+include:
+  - "/user-guide/"
+exclude:
+  - "/api/"
+selectors:
+  toc:
+    - ".md-nav__link"
+  content:
+    - "article.md-content__inner"
+    - "main"
+notes: Scope to /user-guide/; the Python/Rust API references are separate sites.

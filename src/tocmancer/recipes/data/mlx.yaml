@@ -1,0 +1,20 @@
+name: mlx
+description: Apple MLX array framework documentation (Sphinx / ReadTheDocs HTML build).
+start_url: "https://ml-explore.github.io/mlx/build/html/index.html"
+adapter: sphinx
+format: md
+include:
+  - "/mlx/build/html/"
+exclude:
+  - "/_sources/"
+  - "/genindex.html"
+  - "/search.html"
+selectors:
+  toc:
+    - ".wy-menu-vertical a"
+    - "nav a"
+  content:
+    - "main"
+    - "article"
+    - "div[role=main]"
+notes: Sphinx ReadTheDocs theme; the HTML build lives under /build/html/.

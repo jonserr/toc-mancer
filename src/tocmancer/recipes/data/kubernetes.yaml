@@ -1,0 +1,18 @@
+name: kubernetes
+description: Kubernetes concepts documentation.
+start_url: "https://kubernetes.io/docs/concepts/"
+adapter: docusaurus
+format: md
+include:
+  - "/docs/concepts/"
+exclude:
+  - "/docs/reference/generated/"
+selectors:
+  toc:
+    - "nav a"
+    - ".td-sidebar-nav a"
+  content:
+    - "main"
+    - ".td-content"
+notes: Hugo-based but generic/docusaurus selectors extract the main content well.
+max_pages: 200

@@ -1,0 +1,17 @@
+name: docker
+description: Docker Engine and CLI documentation.
+start_url: "https://docs.docker.com/engine/"
+adapter: generic
+format: md
+include:
+  - "/engine/"
+exclude:
+  - "/reference/api/"
+selectors:
+  toc:
+    - "nav a"
+  content:
+    - "main"
+    - "article"
+notes: Large site; keep the include prefix tight and cap pages.
+max_pages: 200

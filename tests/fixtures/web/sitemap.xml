@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.test/docs/index.html</loc></url>
+  <url><loc>https://example.test/docs/install.html</loc></url>
+  <url><loc>https://example.test/blog/post.html</loc></url>
+</urlset>

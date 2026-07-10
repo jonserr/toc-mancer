@@ -1,0 +1,28 @@
+name: toc-mancer
+
+services:
+  # Full production image: static compiler, PDF output, and opt-in JS rendering.
+  # The repository mount makes relative input/output paths available at /work.
+  tocmancer:
+    image: toc-mancer:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+    working_dir: /work
+    volumes:
+      - ./:/work
+    entrypoint: ["tocmancer"]
+    command: ["--help"]
+
+  # Development gate built from the exact same runtime, with Ruff and pytest added.
+  check:
+    image: toc-mancer:dev
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: checks
+    working_dir: /work
+    volumes:
+      - ./:/work
+    command: ["sh", "-c", "ruff format --check . && ruff check . && pytest"]

@@ -1,0 +1,19 @@
+name: gatk
+description: GATK (Genome Analysis Toolkit) documentation.
+start_url: "https://gatk.broadinstitute.org/hc/en-us"
+adapter: generic
+format: md
+include:
+  - "/hc/en-us/"
+exclude:
+  - "/hc/en-us/signin"
+selectors:
+  toc:
+    - "nav a"
+    - ".article-list a"
+  content:
+    - "main"
+    - "article"
+    - ".article-body"
+notes: Zendesk help center; generic adapter with article selectors.
+max_pages: 200

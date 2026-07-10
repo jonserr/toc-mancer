@@ -1,0 +1,18 @@
+name: nextflow
+description: Nextflow workflow language documentation (Sphinx / ReadTheDocs).
+start_url: "https://www.nextflow.io/docs/latest/index.html"
+adapter: sphinx
+format: md
+include:
+  - "/docs/latest/"
+exclude:
+  - "/docs/latest/genindex.html"
+  - "/_sources/"
+selectors:
+  toc:
+    - ".wy-menu-vertical a"
+  content:
+    - "div[role=main]"
+    - "main"
+    - "article"
+notes: Classic Sphinx ReadTheDocs theme.

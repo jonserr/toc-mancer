@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Run tocmancer from its Docker image -- no local Python or venv required.
+#
+# Usage:
+#   ./tocmancer-docker docs "https://example.com/docs/page.html" --format md --out ./out --name page
+#   ./tocmancer-docker corpus ./intake --out ./out --name my-corpus
+#   ./tocmancer-docker doctor
+#
+# The current directory is mounted at /work inside the container, so relative
+# paths like ./out and ./intake work as expected. The default image includes
+# WeasyPrint and Playwright/Chromium; JavaScript rendering remains opt-in:
+#   ./tocmancer-docker docs <URL> --render-js ...
+#
+# Build the image first: make docker-build.
+set -euo pipefail
+
+IMAGE="${TOCMANCER_IMAGE:-toc-mancer:latest}"
+
+if ! docker image inspect "$IMAGE" >/dev/null 2>&1; then
+  echo "Image $IMAGE not found. Build it first:" >&2
+  echo "  make docker-build" >&2
+  exit 1
+fi
+
+exec docker run --rm -v "$PWD:/work" -w /work "$IMAGE" tocmancer "$@"

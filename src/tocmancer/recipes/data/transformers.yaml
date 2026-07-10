@@ -1,0 +1,19 @@
+name: transformers
+description: Hugging Face Transformers documentation.
+start_url: "https://huggingface.co/docs/transformers/index"
+adapter: generic
+format: jsonl
+include:
+  - "/docs/transformers/"
+exclude:
+  - "/docs/transformers/v"
+selectors:
+  toc:
+    - "nav a"
+  content:
+    - "main"
+    - "article"
+    - "div.prose"
+notes: Exclude versioned (/v...) paths to stay on the latest docs; JS-heavy pages may need --render-js.
+render_js: false
+max_pages: 300

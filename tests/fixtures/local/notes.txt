@@ -1,0 +1,1 @@
+Plain text fixture for local corpus parsing.
